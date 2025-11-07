@@ -1,0 +1,34 @@
+# .gitignore for .NET / Visual Studio
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+
+# Visual Studio publish folder
+**/publish/
+
+# Log files
+*.log
+
+# Rider caches
+.idea/
+
+# dotnet core
+project.lock.json
+project.fragment.lock.json
+
+# Rider / JetBrains
+*.sln.iml

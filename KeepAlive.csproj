@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- WinExe so double-click doesn't show console by default; we allocate/hide console in code -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>KeepAlive</AssemblyName>
+    <ApplicationIcon>KeepAlive.ico</ApplicationIcon>
+    <Win32Icon>KeepAlive.ico</Win32Icon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Embed the ICO so single-file publish can still load the icon -->
+    <EmbeddedResource Include="KeepAlive.ico" />
+    <!-- Also copy to output so non-single-file publish can pick it up -->
+    <None Include="KeepAlive.ico" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+  </ItemGroup>
+</Project>
